@@ -19,6 +19,7 @@ import androidx.compose.ui.unit.dp
 import com.example.app.composables.Contadorcafe
 import com.example.app.composables.ListaCompras
 import com.example.app.ui.theme.APPTheme
+import com.example.app.composables.CreateProfileScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -26,7 +27,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             APPTheme {
-                ListaCompras()
+                CreateProfileScreen()
                 }
             }
         }
